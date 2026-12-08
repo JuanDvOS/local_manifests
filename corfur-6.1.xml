@@ -69,5 +69,7 @@
   <project name="android_vendor_qcom_opensource_dataipa" path="hardware/qcom-caf/sm6375-6.1/dataipa" remote="sedona61" revision="097d03efe9d5d3960a1e3a941c481327fb589270" upstream="refs/heads/lineage-24.0-6.1" />
   <remove-project path="vendor/qcom/opensource/commonsys-intf/display" optional="true" />
   <project name="android_vendor_qcom_opensource_display-commonsys-intf" path="vendor/qcom/opensource/commonsys-intf/display" remote="lineage" revision="fbd3e92a492a2d192595e6ae0237cc5eb32f74cb" upstream="refs/heads/lineage-24.0" />
+  <remove-project path="hardware/lineage/compat" optional="true" />
+  <project name="android_hardware_lineage_compat" path="hardware/lineage/compat" remote="lineage" revision="f94b92825fe40b51ad03cc000abea3405ed148f4" upstream="refs/heads/lineage-24.0" />
   <remove-project path="hardware/qcom-caf/sm8650/display" optional="true" />
 </manifest>
