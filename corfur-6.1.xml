@@ -2,6 +2,7 @@
 <manifest>
   <remote name="juandvos" fetch="https://github.com/JuanDvOS/" />
   <remote name="sedona61" fetch="https://github.com/Motorola-Sedona61/" />
+  <remote name="deivid21" fetch="https://gitlab.com/Deivid21/" />
 
   <remove-project path="device/motorola/corfur" optional="true" />
   <project name="android_device_motorola_corfur-6.1" path="device/motorola/corfur" remote="juandvos" revision="refs/heads/lineage-24.0" />
@@ -59,4 +60,13 @@
   <project name="android_vendor_qcom_opensource_data_ipa_cfg_mgr" path="hardware/qcom-caf/sm6375-6.1/data-ipa-cfg-mgr" remote="sedona61" revision="25c9f00bca0421b62abf3aaed37f5ddd4e291260" upstream="refs/heads/lineage-24.0-6.1" />
   <remove-project path="hardware/qcom-caf/sm6375-6.1/dataipa" optional="true" />
   <project name="android_vendor_qcom_opensource_dataipa" path="hardware/qcom-caf/sm6375-6.1/dataipa" remote="sedona61" revision="097d03efe9d5d3960a1e3a941c481327fb589270" upstream="refs/heads/lineage-24.0-6.1" />
+
+  <!-- Moto Camera 4 (Deivid21 android-17) -->
+  <project name="proprietary_vendor_motorola_MotCamera-common" path="vendor/motorola/MotCamera-common" remote="deivid21" revision="ff69bf92528c2253ad1f8669d33c6fa8ed78f5c7" upstream="refs/heads/android-17" clone-depth="1" />
+  <project name="proprietary_vendor_motorola_MotorolaSettingsProvider" path="vendor/motorola/MotorolaSettingsProvider" remote="deivid21" revision="781e4dab62849b7ccdb15e14d41855c92cf716b9" upstream="refs/heads/android-17" clone-depth="1" />
+  <project name="proprietary_vendor_motorola_MotCameraAI-common" path="vendor/motorola/MotCameraAI-common" remote="deivid21" revision="a146126245f0592d59a910edb55a0752f3774b60" upstream="refs/heads/android-17" clone-depth="1" />
+  <project name="proprietary_vendor_motorola_MotoSignatureApp" path="vendor/motorola/MotoSignatureApp" remote="deivid21" revision="0949d5c2acfe7dbe25a38b417f3e47ebdf032967" upstream="refs/heads/android-17" clone-depth="1" />
+  <project name="proprietary_vendor_motorola_MotCamera4-sm6375" path="vendor/motorola/MotCamera4-sm6375" remote="deivid21" revision="3dead11d5ea804d7fe9b9ed26ed591a3805f7d61" upstream="refs/heads/android-17" clone-depth="1" />
+  <project name="proprietary_vendor_motorola_MotoPhotoEditor" path="vendor/motorola/MotoPhotoEditor" remote="deivid21" revision="ce014d2da1a56f15e295079a16b5cd23d38fc295" upstream="refs/heads/android-17" clone-depth="1" />
+  <project name="proprietary_vendor_motorola_MotCamera3AI-sm6375" path="vendor/motorola/MotCamera3AI-sm6375" remote="deivid21" revision="c6e2657b81e63a0d6db755e2b81abd702ba60d06" upstream="refs/heads/android-17" clone-depth="1" />
 </manifest>
