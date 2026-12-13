@@ -5,7 +5,7 @@
   <remote name="deivid21" fetch="https://gitlab.com/Deivid21/" />
 
   <remove-project path="device/motorola/corfur" optional="true" />
-  <project name="android_device_motorola_corfur-6.1" path="device/motorola/corfur" remote="juandvos" revision="refs/heads/calla" />
+  <project name="android_device_motorola_corfur" path="device/motorola/corfur" remote="juandvos" revision="refs/heads/calla" />
   <remove-project path="device/motorola/corfur-kernel" optional="true" />
   <project name="android_device_motorola_corfur-kernel-6.1" path="device/motorola/corfur-kernel" remote="juandvos" revision="a74f1c39153e271ded0f50f974760fec8306abc7" upstream="refs/heads/lineage-24.0" />
   <remove-project path="device/motorola/sm6375-common" optional="true" />
